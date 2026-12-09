@@ -1,7 +1,7 @@
 ## Exp 8: Reproducing an Image Using Prompts for Image Generation
 
-# Date :
-# Reg. No. 
+# Date :9-12-2026
+# Reg.No:212225040171
 
 ## Aim:
 To demonstrate the ability of text-to-image generation tools to reproduce an existing image by crafting precise prompts. The goal is to identify key elements within the image and use these details to generate an image as close as possible to the original.
@@ -95,6 +95,7 @@ Basic Prompt
 
 Original Image: 
 
+<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/731cae83-5c1b-45d2-a866-6815d737e0be" />
 
 
 
@@ -102,7 +103,10 @@ Final Prompt
 
 "High-resolution winter landscape photography. A small wooden cabin surrounded by snow-covered pine trees. Warm sunrise light casts pink, orange, and golden tones across the sky. Soft morning rays illuminate the snowy ground with cool blue shadows. Crisp textures, realistic lighting, slightly elevated viewpoint, peaceful, detailed, cinematic."
 
-AI-Generated Image: image
+AI-Generated Image: 
+
+<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/c1912c71-1845-4b82-a89a-90af0a833f40" />
+
 
 Comparison Report Summary
 
@@ -131,13 +135,19 @@ Basic Prompt
 
 "A street café at night."
 
-Original Image: image
+Original Image: 
+
+<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/b86646db-7b28-4c36-8778-7bdbe6d34b1c" />
+
 
 Final Prompt
 
 "Cozy street café at night with warm yellow lights. Wet pavement reflecting the glow, indicating light rain earlier. People walking in the background, soft shadows, atmospheric digital art style. Vibrant highlights, deep contrast, cinematic night lighting, detailed textures."
 
-AI-Generated Image: image
+AI-Generated Image:
+
+<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/36c176e6-6415-426f-914a-37eadd2afb37" />
+
 
 Comparison Report Summary
 
@@ -167,5 +177,6 @@ Prompt can specify:
 ## Conclusion:
 By using detailed and well-crafted prompts, text-to-image generation models can be effective in reproducing an image closely. The quality of the generated image depends on how accurately the prompt describes the image's key elements. The experiment demonstrates the importance of prompt refinement and iteration when working with AI tools to achieve desired outcomes. With practice, the model can generate images that closely match real-world visuals, which is useful for creative and practical applications.
 
+## Result:
+Thus, the ability of text-to-image generation tools to reproduce an existing image using precise prompts was demonstrated successfully.
 
-## IMAGES: (CHOOSE ANY TWO BELOW AND REPRODUCE)

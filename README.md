@@ -158,12 +158,12 @@ The café's atmosphere and nighttime mood matched closely.
 
 Differences:
 
-The number of pedestrians varied.
-Street elements like lamps or signs may shift in shape.
+1.The number of pedestrians varied.
 
-Adjustment Lesson:
+2.Street elements like lamps or signs may shift in shape.
 
-Prompt can specify:
+# Adjustment Lesson: 
+  Prompt can specify:
 
 "Limit background pedestrians, preserve café door placement, maintain wet reflective pavement."
 
